@@ -1,0 +1,19 @@
+# Requirements for ReAct Agent
+# =============================
+# This project intentionally uses minimal dependencies.
+# No agentic frameworks (LangChain, CrewAI, etc.) are used.
+
+# HTTP requests library for API calls
+# Used by: openrouter.py, tools.py (weather, arxiv)
+requests>=2.28.0
+
+# Modal - for serverless deployment
+# Only needed if you're deploying to modal.com
+modal>=0.56.0
+
+# That's it! We use only:
+# - requests: For HTTP API calls
+# - modal: For cloud deployment (optional)
+# - Standard library modules: json, re, math, datetime, sys, os, typing
+#
+# No LangChain, CrewAI, AutoGen, or LlamaIndex - everything is built from scratch!
